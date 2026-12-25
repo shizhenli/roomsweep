@@ -1,0 +1,36 @@
+{
+  "slug": "roomsweep",
+  "siteId": "G17-roomsweep",
+  "brandName": "RoomSweep",
+  "tagline": "Room-by-Room Cleaning Routines & Crew Checklists",
+  "niche": "Households and small cleaning teams running structured checklists",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/roomsweep",
+  "ga4MeasurementId": "",
+  "productName": "Home Cleaning Routine Kit",
+  "productShortName": "Cleaning Routine Kit",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_1lqZfPz6cyfhC0qSWObHbQ",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "studio-calm",
+  "heroImage": "/images/roomsweep-hero.jpg",
+  "guideSlugs": [
+    "cleaning-time-by-room-guide",
+    "house-cleaning-quote-margin-guide"
+  ],
+  "tools": [
+    "/tools/cleaning-time-estimator/",
+    "/tools/cleaning-quote-calculator/",
+    "/tools/crew-margin-calculator/",
+    "/tools/chore-rotation-builder/"
+  ],
+  "theme": {
+    "bg": "#F4FAFB",
+    "surface": "#FFFFFF",
+    "ink": "#0F172A",
+    "accent": "#0E7490",
+    "accent_soft": "#CFFAFE",
+    "secondary": "#15803D"
+  }
+}

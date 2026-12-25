@@ -1,0 +1,1916 @@
+{
+  "slug": "roomsweep",
+  "siteId": "G17-roomsweep",
+  "brandName": "RoomSweep",
+  "designVariant": "studio-calm",
+  "tagline": "Room-by-Room Cleaning Routines & Crew Checklists",
+  "siteUrl": "https://roomsweep.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_1lqZfPz6cyfhC0qSWObHbQ",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Home Cleaning Routine Kit",
+  "productShortName": "Cleaning Routine Kit",
+  "serviceOnly": false,
+  "niche": "Households and small cleaning teams running structured checklists",
+  "hero": {
+    "eyebrow": "Room-by-room cleaning times, quotes and rotations",
+    "titleHtml": "Clean every room in order — <em>and quote the job before you pick up a cloth.</em>",
+    "lead": "RoomSweep turns room sizes, clutter, pets and deep-clean add-ons into realistic crew time, a margin-safe quote and a repeatable weekly rotation. Use the free calculators first, then run the route from one offline workbook.",
+    "primaryCta": "Try the free cleaning time calculator",
+    "secondaryCta": "Get the $19 routine kit",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for homes and small crews",
+      "Workbook works offline"
+    ],
+    "chip": "For households and 1–4 person cleaning teams",
+    "badgeLabel": "Sample weekly quote",
+    "badgeValue": "$132",
+    "badgeNote": "3-bed home · 2-person crew · 26% margin",
+    "heroAlt": "A calm hallway with a caddy of cleaning supplies, a room checklist and a clipboard"
+  },
+  "seo": {
+    "homeTitle": "Room-by-Room Cleaning Time & Quote Calculators | RoomSweep",
+    "homeDescription": "Free cleaning calculators for households and small teams: estimate room-by-room cleaning time, quote standard and deep cleans, check crew margin and build a weekly chore rotation — plus a $19 offline routine kit.",
+    "proKitTitle": "RoomSweep Home Cleaning Routine Kit — $19 Offline Checklists & Quote Workbook",
+    "proKitDescription": "Run a cleaner home or small cleaning business with four linked worksheets: room checklist, time estimate, quote and margin log, and weekly rotation. Printable checklists, pricing formulas and a client quote sheet in one $19 kit.",
+    "guidesTitle": "Cleaning Time, Pricing & Chore Rotation Guides | RoomSweep",
+    "guidesDescription": "Practical guides for households and cleaning teams: estimate time room by room, price standard and deep cleans, protect crew margin and build a chore rotation that actually gets followed."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to run the clean",
+    "title": "From “we will just tidy up” to a room list, a time and a price.",
+    "lead": "Cleaning work goes sideways in the gaps: a bathroom that takes twice as long as expected, a deep clean priced like a weekly tidy, or a rotation that collapses because nobody knows whose turn it is. RoomSweep puts the room, the minutes, the crew and the quote on the same page.",
+    "beforeTag": "Before RoomSweep",
+    "beforeTitle": "Busy, underpriced, and missing rooms.",
+    "beforeLead": "You clean from memory, quote from the size of the house and discover the oven, the pet hair and the upstairs bathroom after you have already named a price. At home, the same three people do most of the work while the chore chart fades on the fridge.",
+    "beforeItems": [
+      "Cleaning time guessed from square footage instead of room count and condition.",
+      "Deep cleans quoted like standard cleans, so the extra two hours come out of your margin.",
+      "Supplies and travel left out of the price until the job is already won.",
+      "Chore charts with no rotation, no minutes and no owner for the awkward jobs."
+    ],
+    "afterTag": "With RoomSweep",
+    "afterTitle": "Counted, timed, priced and rotated.",
+    "afterLead": "You enter the rooms and condition, see the crew-hours and labor cost, add supplies and travel, then send a quote that holds its margin. At home, the weekly and monthly rotation gives every task an owner and a realistic block of time.",
+    "afterItems": [
+      "Room-by-room minutes that adjust for clutter, pets and deep-clean work.",
+      "A quote that includes labor, supplies, travel, frequency discount and target margin.",
+      "A crew margin view that shows what each job really leaves after pay and overhead.",
+      "A four-week chore rotation with daily, weekly and monthly tasks assigned by name."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Home Cleaning Routine Workbook",
+        "description": "Four linked worksheets: Room Checklist, Time Estimate, Quote & Margin and Weekly Rotation.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "PDF",
+        "title": "Printable Room Checklists",
+        "description": "Kitchen, bathroom, bedroom, living area and deep-clean checklists sized for a clipboard or fridge.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Cleaning Time & Quote Formula Card",
+        "description": "A one-page reference for room minutes, deep-clean loads, crew-hours and margin-safe quoting.",
+        "file": "PDF"
+      },
+      {
+        "icon": "CSV",
+        "title": "Room & Supply Price Starter",
+        "description": "Editable rows for common rooms, task minutes, supplies and local hourly rates.",
+        "file": ".csv"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Pro Workbook preview",
+    "title": "See the cleaning workbook before you buy it.",
+    "lead": "Click through the four real worksheets. This is the same formula-linked structure you get in the Home Cleaning Routine Kit — built for a home on a weekly rhythm or a small crew running three jobs a day.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One route, one crew, one steady margin.",
+    "sideLead": "No blank tabs. Enter the rooms and condition, check the minutes and crew size, price the job and track what the week actually earned.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: printable room checklists, a one-page time and quote formula card and an editable room and supply price starter.",
+    "imageAlt": "Illustrated preview of the RoomSweep room checklist, time estimate, quote and weekly rotation workbook tabs",
+    "tabs": [
+      {
+        "key": "checklist",
+        "label": "Room Checklist",
+        "sheetTitle": "Room_Checklist.xlsx · Weekly reset · 3 bed / 2 bath",
+        "columns": [
+          "Room",
+          "Task",
+          "Minutes",
+          "Done",
+          "Notes"
+        ],
+        "numericCols": [
+          2
+        ],
+        "rows": [
+          [
+            "Kitchen",
+            "Counters, sink and hob",
+            "20",
+            "Yes",
+            "Degrease backsplash"
+          ],
+          [
+            "Bathroom",
+            "Shower, toilet and mirror",
+            "25",
+            "Yes",
+            "Fresh towels"
+          ],
+          [
+            "Primary bedroom",
+            "Dust, linens and floors",
+            "18",
+            "No",
+            "Change sheets"
+          ],
+          [
+            "Hallway",
+            "Floors, mirrors and skirting",
+            "10",
+            "Yes",
+            "Vacuum edges"
+          ]
+        ],
+        "highlight": [
+          "Weekly reset",
+          "4 rooms",
+          "73 min",
+          "2-person crew",
+          "Ready to print"
+        ],
+        "footer": "Minutes are working minutes for one cleaner; the time estimate tab turns them into crew-hours and elapsed time.",
+        "pill": "73 room minutes"
+      },
+      {
+        "key": "time",
+        "label": "Time Estimate",
+        "sheetTitle": "Time_Estimate.xlsx · 3-bed home · standard clean",
+        "columns": [
+          "Room",
+          "Size",
+          "Clutter",
+          "Minutes",
+          "Crew"
+        ],
+        "numericCols": [
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Kitchen",
+            "140 sq ft",
+            "Normal",
+            "38",
+            "2"
+          ],
+          [
+            "Bathroom",
+            "45 sq ft",
+            "Normal",
+            "24",
+            "1"
+          ],
+          [
+            "Living room",
+            "320 sq ft",
+            "Light",
+            "32",
+            "2"
+          ],
+          [
+            "Bedrooms",
+            "3 rooms",
+            "Normal",
+            "48",
+            "2"
+          ]
+        ],
+        "highlight": [
+          "Whole home",
+          "3 bed / 2 bath",
+          "Normal clutter",
+          "142 min",
+          "2.4 crew-hours"
+        ],
+        "footer": "Clutter, pets and deep-clean work are applied as percentage loads on the Time Estimate tab.",
+        "pill": "142 home minutes"
+      },
+      {
+        "key": "quote",
+        "label": "Quote & Margin",
+        "sheetTitle": "Quote_Margin.xlsx · Week 12 jobs",
+        "columns": [
+          "Job",
+          "Crew hrs",
+          "Quote",
+          "Cost",
+          "Margin"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "3-bed weekly",
+            "3.2",
+            "$132",
+            "$98",
+            "25.8%"
+          ],
+          [
+            "Deep move-out",
+            "6.5",
+            "$301",
+            "$226",
+            "25.0%"
+          ],
+          [
+            "Small condo biweekly",
+            "2.0",
+            "$79",
+            "$62",
+            "21.6%"
+          ],
+          [
+            "Office refresh",
+            "4.0",
+            "$158",
+            "$119",
+            "24.7%"
+          ]
+        ],
+        "highlight": [
+          "Week total",
+          "4 jobs",
+          "$670",
+          "$505",
+          "24.6% margin"
+        ],
+        "footer": "Cost includes crew labor, supplies and travel; margin is profit divided by the quoted price.",
+        "pill": "24.6% week margin"
+      },
+      {
+        "key": "rotation",
+        "label": "Weekly Rotation",
+        "sheetTitle": "Weekly_Rotation.xlsx · Four-week cycle",
+        "columns": [
+          "Day",
+          "Zone",
+          "Task",
+          "Owner",
+          "Status"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "Mon",
+            "Kitchen",
+            "Counters and sink",
+            "Maya",
+            "Done"
+          ],
+          [
+            "Tue",
+            "Bathrooms",
+            "Shower and toilet",
+            "Luis",
+            "Done"
+          ],
+          [
+            "Wed",
+            "Living room",
+            "Dust and vacuum",
+            "Priya",
+            "Open"
+          ],
+          [
+            "Fri",
+            "Floors",
+            "Mop and bins",
+            "Maya",
+            "Open"
+          ]
+        ],
+        "highlight": [
+          "Week 12",
+          "Kitchen daily",
+          "Bathroom x2",
+          "Rotation: 4 weeks",
+          "2 open tasks"
+        ],
+        "footer": "Rotation repeats every four weeks; daily tasks stay with the zone owner and monthly tasks move to Saturday.",
+        "pill": "4-week rotation"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Is RoomSweep for my own home or for a cleaning business?",
+      "a": "Both. The workbook contains a household rotation for shared chores and a quote and margin section for small cleaning teams. A single cleaner can use the same room times to price clients, while a household can print the checklists and assign the weekly rotation without any pricing work."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-job charges or renewals. The free web calculators stay free, and the workbook, printable checklists, formula card and price starter are yours to keep and use offline."
+    },
+    {
+      "q": "Do I need Excel, Google Sheets or special software?",
+      "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The checklists and formula card are PDFs, and the room and supply starter is a plain .csv. No macros, add-ins or paid software are required."
+    },
+    {
+      "q": "How is a deep clean different from a standard clean?",
+      "a": "A deep clean adds detailed work such as inside appliances, limescale, skirting, door frames and built-up grime. The calculator adds 45% to room time and 35% to supply use as a planning default; adjust those assumptions once you have timed two or three real deep cleans."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If a file does not open or you are unsure how to set your room times, crew size or hourly rate, email support and we will help you get the kit running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A cleaning routine that holds its shape.",
+    "lead": "Start with the free calculators. When you are ready to stop rebuilding checklists and quote sheets, the kit is $19 once — and it is yours to keep.",
+    "cardEyebrow": "RoomSweep Home Cleaning Routine Kit",
+    "cardTitle": "Room checklists, time estimates, quotes and rotation in one workbook.",
+    "cardLead": "A complete routine kit for homes and small cleaning teams: room-by-room checklists, realistic time estimates, margin-safe quotes and a four-week chore rotation.",
+    "note": "No subscription. No per-job fees. Works offline.",
+    "features": [
+      "4-tab Home Cleaning Routine Workbook (.xlsx)",
+      "Printable room and deep-clean checklists (PDF)",
+      "Cleaning time and quote formula card (PDF)",
+      "Room and supply price starter with editable rates (.csv)",
+      "Crew-hours, quote margin and weekly rotation formulas linked across tabs",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Routine Kit — $19",
+    "guarantee": "14-day money-back guarantee. If the kit does not fit your home or cleaning workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Home Cleaning Routine Kit",
+    "heroEyebrow": "RoomSweep Home Cleaning Routine Kit",
+    "heroTitle": "Run the clean from a list, not from memory.",
+    "heroLead": "Stop re-quoting every home from the seat of your car and rewriting the same chore chart every month. Get one offline workbook that keeps room checklists, cleaning times, quote margins and the weekly rotation in sync — built for households and small cleaning teams.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-job charges. 14-day money-back guarantee.",
+    "cta": "Get the Routine Kit — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a room checklist, a time estimate, a quote and margin log, and a four-week rotation that gives every task an owner.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from a walk-through to a repeatable clean.",
+    "stepsLead": "Set your room times, rates and supplies once. After that, every home is a short update instead of a blank sheet of paper.",
+    "steps": [
+      {
+        "title": "Walk the rooms and set the condition",
+        "description": "Enter bedrooms, bathrooms, living area, clutter level, pets and whether the job is a deep clean. The workbook turns the room list into crew-hours and elapsed time."
+      },
+      {
+        "title": "Price the job with real costs",
+        "description": "Add your hourly rate, supplies, travel and frequency discount. The quote sheet applies your target margin and shows the profit before you send the number."
+      },
+      {
+        "title": "Run the route and rotate the chores",
+        "description": "Print the room checklist for the job, log the completed quote and assign daily, weekly and monthly tasks in the rotation tab so the work stays shared."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 routine kit.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the workbook on a laptop, print the checklists for the job and use the same formulas for every home.",
+    "compareEyebrow": "Free tools vs Pro Kit",
+    "compareTitle": "Free calculators answer one question. The kit runs the week.",
+    "compareLead": "The free web calculators stay free. The kit is for homes and small teams that want the room checklist, time estimate, quote margin and chore rotation in one offline file.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Cleaning time",
+        "Estimate one home with room count, clutter, pets and deep-clean load",
+        "Time Estimate tab that totals a full room list and crew-hours"
+      ],
+      [
+        "Room checklist",
+        "Not included",
+        "Room Checklist tab with task, minutes, done and notes"
+      ],
+      [
+        "Client quote",
+        "Quote a single job with labor, supplies, travel and margin",
+        "Quote & Margin tab with a weekly job log and real margin"
+      ],
+      [
+        "Crew pay",
+        "Check one team configuration with jobs, pay and overhead",
+        "Quote & Margin plus the crew margin calculator for payroll planning"
+      ],
+      [
+        "Deep clean",
+        "Apply a 45% time load to one estimate",
+        "Deep-clean checklist and pricing lines built into the workbook"
+      ],
+      [
+        "Chore rotation",
+        "Plan tasks and minutes for one household",
+        "Weekly Rotation tab with day, zone, task, owner and status"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Kit questions",
+    "faqTitle": "A few things cleaners and households ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The checklists and formula card are PDFs, and the price starter is a plain .csv. No macros or add-ins are required."
+      },
+      {
+        "q": "Can I use my own room list and cleaning times?",
+        "a": "Yes. Replace the example rooms, task minutes, supplies and hourly rate with your own numbers. The formulas recalculate crew-hours, quote margin and the weekly rotation, so the kit matches the way you actually clean."
+      },
+      {
+        "q": "Does the quote include supplies and travel?",
+        "a": "Yes. The quote calculator and workbook have separate lines for labor, supplies and travel. You can also apply a weekly or biweekly frequency discount and set a target margin so the final price protects the business."
+      },
+      {
+        "q": "Can I use it for a two-person or three-person crew?",
+        "a": "Yes. Enter the crew size on the time estimate and the team pay, jobs per week and non-billable hours on the margin calculator. The elapsed time on site falls with a larger crew while crew-hours stay the same."
+      },
+      {
+        "q": "How is the kit delivered?",
+        "a": "Files are delivered as an instant digital download after checkout. If something does not open or you need help setting room times, crew size or margins, email support and we will help you get the kit running."
+      }
+    ],
+    "buyTitle": "Get the RoomSweep Home Cleaning Routine Kit",
+    "buyLead": "Everything you need to estimate cleaning time, send a margin-safe quote and keep a household rotation moving — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab room checklist, time estimate, quote margin and rotation workbook (.xlsx)",
+      "Printable room and deep-clean checklists (PDF)",
+      "Room and supply price starter (.csv) plus a cleaning time and quote formula card",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "cleaning-time-estimator",
+      "name": "Room-by-Room Cleaning Time Estimator",
+      "navLabel": "Cleaning Time Calculator",
+      "navHint": "Room minutes, crew-hours and labor",
+      "cardTitle": "Room-by-Room Cleaning Time Estimator",
+      "cardDescription": "Estimate cleaning time from bedrooms, bathrooms, living area, clutter, pets, deep-clean work and crew size, then see labor cost.",
+      "cardCta": "Time a clean",
+      "icon": "clock",
+      "seoTitle": "Room-by-Room Cleaning Time Estimator (Free) | RoomSweep",
+      "seoDescription": "Free cleaning time calculator: enter bedrooms, bathrooms, living area, clutter level, pets, deep-clean work and crew size to get room minutes, crew-hours, elapsed time and labor cost.",
+      "eyebrow": "Free cleaning time tool",
+      "heroTitle": "Room-by-Room Cleaning Time Estimator",
+      "heroLead": "Turn a home walk-through into crew-hours, elapsed time and a labor cost you can quote.",
+      "metaPills": [
+        "No sign-up",
+        "Clutter + pets + deep clean",
+        "Works on mobile"
+      ],
+      "intro": "Cleaning time is not one number per square foot. A bathroom with limescale, a kitchen with clutter and a home with two shedding dogs all take longer than the floor plan suggests. This estimator starts from a room-by-room base, applies condition loads, divides by crew size and shows the labor cost at your hourly rate.",
+      "formulaTitle": "How the cleaning time is built",
+      "formulaLead": "The base covers a normal-condition home. Clutter, pets and deep-clean work are applied as percentage loads, then the total is split across the crew.",
+      "formulas": [
+        {
+          "label": "Base room time",
+          "code": "28 + (Bedrooms × 16) + (Bathrooms × 24) + (Living sq ft ÷ 500 × 22)",
+          "note": "The base includes a standard kitchen, circulation areas and a normal reset of each room."
+        },
+        {
+          "label": "Condition-adjusted minutes",
+          "code": "Base × Clutter factor × Pet load × Deep-clean load",
+          "note": "Clutter is 0.90 light, 1.00 normal or 1.25 heavy. Pets add 12% and a deep clean adds 45%."
+        },
+        {
+          "label": "Crew-hours",
+          "code": "Condition-adjusted minutes ÷ 60",
+          "note": "Crew-hours are the total work hours across everyone on the job."
+        },
+        {
+          "label": "Elapsed time on site",
+          "code": "Crew-hours ÷ Crew size",
+          "note": "A two-person crew finishes in half the clock time, but the labor cost stays the same."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Bedrooms",
+            "3 × 16 minutes",
+            "48 min"
+          ],
+          [
+            "Bathrooms",
+            "2 × 24 minutes",
+            "48 min"
+          ],
+          [
+            "Living area",
+            "1,400 ÷ 500 × 22",
+            "61.6 min"
+          ],
+          [
+            "Base room time",
+            "28 + 48 + 48 + 61.6",
+            "185.6 min"
+          ],
+          [
+            "Heavy clutter load",
+            "185.6 × 1.25",
+            "232 min"
+          ],
+          [
+            "Deep-clean load",
+            "232 × 1.45",
+            "336.4 min"
+          ],
+          [
+            "Crew-hours",
+            "336.4 ÷ 60",
+            "5.61 crew-hours"
+          ],
+          [
+            "Elapsed time",
+            "5.61 ÷ 2 cleaners",
+            "2.80 hours"
+          ]
+        ]
+      },
+      "howToTitle": "How to time a home without guessing at the door",
+      "steps": [
+        "Count bedrooms and bathrooms rather than relying on square footage. These rooms drive the most task minutes.",
+        "Enter the main living area in square feet. Keep it to one open-plan total if the rooms flow together.",
+        "Choose the clutter level that matches the home on the day of the clean, not its best-ever day.",
+        "Turn on pets for hair, dander and nose prints. Add a deep clean when inside appliances, limescale or built-up grime are in scope.",
+        "Set the crew size and your hourly rate. Use crew-hours for pricing and elapsed time for scheduling.",
+        "Compare the result with your last three similar jobs. If you are consistently faster or slower, adjust the room base once and reuse it."
+      ],
+      "notes": [
+        {
+          "heading": "Crew size changes the clock, not the cost",
+          "body": "Adding a second cleaner cuts the time on site, but it does not cut the work. Two cleaners for two hours is four crew-hours of labor. Price from crew-hours, schedule from elapsed time, and avoid the trap of quoting a two-person job as if it took one person half the time."
+        },
+        {
+          "heading": "Use two or three real homes to calibrate",
+          "body": "The default room minutes are a starting point, not a verdict. Time your next three cleans by room and compare them with the estimate. A home with a large kitchen or three bathrooms may need a different base, while a small apartment may need less. Update the workbook once and every future estimate gets sharper."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How long does it take to clean a 3-bedroom house?",
+          "a": "A standard clean of a 3-bed, 2-bath home around 1,400 sq ft lands near 3.1 crew-hours before condition loads. With heavy clutter and a deep clean, the same home can reach 5.6 crew-hours. A two-person crew would spend about 2.8 hours on site for the deep clean."
+        },
+        {
+          "q": "Should I quote by square footage or by room?",
+          "a": "Use rooms for the task count and square footage for open living areas. A 2,000 sq ft open-plan home with one bathroom is faster than a 1,600 sq ft home with three bathrooms and a large kitchen. Room count captures the fixtures, corners and surfaces that take time."
+        },
+        {
+          "q": "How much extra time does a deep clean add?",
+          "a": "The calculator uses a 45% time load and a 35% supply load for a deep clean. That covers inside appliances, limescale, skirting, door frames and built-up grime. If your deep cleans include carpets, windows or garages, add those as separate line items."
+        }
+      ],
+      "calc": {
+        "title": "Room-by-Room Cleaning Time Estimator",
+        "subtitle": "Rooms, condition and crew size to crew-hours, elapsed time and labor cost.",
+        "kicker": "Cleaning time",
+        "note": "Use the condition on the day of the clean. Crew-hours drive the quote; elapsed time drives the schedule.",
+        "presets": [
+          {
+            "key": "three-bed-standard",
+            "label": "3-bed standard",
+            "values": {
+              "bedrooms": 3,
+              "bathrooms": 2,
+              "livingArea": 1400,
+              "clutterLevel": "normal",
+              "pets": false,
+              "deepClean": false,
+              "crewSize": 2,
+              "hourlyRate": 28
+            }
+          },
+          {
+            "key": "two-bed-deep",
+            "label": "2-bed deep clean",
+            "values": {
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "livingArea": 950,
+              "clutterLevel": "heavy",
+              "pets": true,
+              "deepClean": true,
+              "crewSize": 2,
+              "hourlyRate": 30
+            }
+          },
+          {
+            "key": "small-apartment",
+            "label": "Small apartment",
+            "values": {
+              "bedrooms": 1,
+              "bathrooms": 1,
+              "livingArea": 650,
+              "clutterLevel": "light",
+              "pets": false,
+              "deepClean": false,
+              "crewSize": 1,
+              "hourlyRate": 25
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "bedrooms",
+            "label": "Bedrooms",
+            "type": "number",
+            "default": 3,
+            "min": 0,
+            "max": 10,
+            "step": 1
+          },
+          {
+            "key": "bathrooms",
+            "label": "Bathrooms",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 8,
+            "step": 1
+          },
+          {
+            "key": "livingArea",
+            "label": "Living area",
+            "type": "number",
+            "default": 1400,
+            "min": 200,
+            "max": 10000,
+            "step": 50,
+            "unit": "sq ft"
+          },
+          {
+            "key": "clutterLevel",
+            "label": "Clutter level",
+            "type": "select",
+            "default": "normal",
+            "options": [
+              {
+                "value": "light",
+                "label": "Light (0.90×)"
+              },
+              {
+                "value": "normal",
+                "label": "Normal (1.00×)"
+              },
+              {
+                "value": "heavy",
+                "label": "Heavy (1.25×)"
+              }
+            ]
+          },
+          {
+            "key": "pets",
+            "label": "Pets in the home",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Adds 12% for hair, dander and nose prints."
+          },
+          {
+            "key": "deepClean",
+            "label": "Deep-clean scope",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Adds 45% for built-up grime, limescale and detailed edges."
+          },
+          {
+            "key": "crewSize",
+            "label": "Crew size",
+            "type": "number",
+            "default": 2,
+            "min": 1,
+            "max": 6,
+            "step": 1,
+            "unit": "people"
+          },
+          {
+            "key": "hourlyRate",
+            "label": "Labor rate",
+            "type": "number",
+            "default": 28,
+            "min": 0,
+            "step": 1,
+            "prefix": "$",
+            "unit": "/h"
+          }
+        ],
+        "compute": "var br=Math.max(0,Number(v.bedrooms)),ba=Math.max(0,Number(v.bathrooms)),area=Math.max(0,Number(v.livingArea)),crew=Math.max(1,Math.round(Number(v.crewSize))),rate=Math.max(0,Number(v.hourlyRate));var factorMap={light:0.9,normal:1,heavy:1.25};var factor=factorMap[v.clutterLevel]||1;var baseMinutes=28+br*16+ba*24+(area/500)*22;var afterClutter=baseMinutes*factor;var clutterAdd=afterClutter-baseMinutes;var petsAdd=afterClutter*(v.pets?0.12:0);var afterPets=afterClutter+petsAdd;var deepAdd=afterPets*(v.deepClean?0.45:0);var totalMinutes=afterPets+deepAdd;var crewHours=totalMinutes/60;var elapsedHours=crewHours/crew;var laborCost=crewHours*rate;return {totalMinutes:totalMinutes,crewHours:crewHours,elapsedHours:elapsedHours,laborCost:laborCost,baseMinutes:baseMinutes,clutterAdd:clutterAdd,petsAdd:petsAdd,deepAdd:deepAdd};",
+        "results": [
+          {
+            "key": "crewHours",
+            "label": "Crew-hours",
+            "format": "number",
+            "digits": 2,
+            "sub": "Total working hours across the crew"
+          },
+          {
+            "key": "elapsedHours",
+            "label": "Elapsed time on site",
+            "format": "number",
+            "digits": 2,
+            "sub": "Clock time with the chosen crew size"
+          },
+          {
+            "key": "laborCost",
+            "label": "Labor cost",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Crew-hours multiplied by the hourly rate"
+          },
+          {
+            "key": "baseMinutes",
+            "label": "Base room time",
+            "format": "number",
+            "digits": 0,
+            "sub": "Before clutter, pets and deep-clean loads"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "baseMinutes",
+            "label": "Base room minutes",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "clutterAdd",
+            "label": "Clutter load",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "petsAdd",
+            "label": "Pet load",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "deepAdd",
+            "label": "Deep-clean load",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "totalMinutes",
+            "label": "Total work minutes",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "laborCost",
+            "label": "Labor cost",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.deepClean",
+            "level": "info",
+            "text": "Deep clean is on. The estimate adds 45% to room time; add separate lines for carpets, windows, ovens or garages if they are in scope."
+          },
+          {
+            "when": "v.clutterLevel === 'heavy'",
+            "level": "warn",
+            "text": "Heavy clutter adds 25% to the base time. If the home needs a pre-clean tidy before the actual clean, quote that as a separate visit."
+          },
+          {
+            "when": "m.elapsedHours > 6",
+            "level": "warn",
+            "text": "More than six hours on site is a long single visit. Split the work across two days or add a cleaner so the schedule does not collapse."
+          },
+          {
+            "when": "m.totalMinutes > 0",
+            "level": "ok",
+            "text": "Use crew-hours for the quote and elapsed time for the booking time. Update the room base after three similar homes."
+          }
+        ],
+        "copy": {
+          "title": "ROOMSWEEP — CLEANING TIME ESTIMATE",
+          "lines": [
+            "Home: {bedrooms} bedrooms · {bathrooms} bathrooms · {livingArea} sq ft",
+            "Condition: {clutterLevel} clutter · pets: {pets} · deep clean: {deepClean}",
+            "Base room time: {baseMinutes} min · clutter add: {clutterAdd} min · pet add: {petsAdd} min · deep-clean add: {deepAdd} min",
+            "Total work: {totalMinutes} min · crew-hours: {crewHours} · elapsed on site: {elapsedHours} h with {crewSize} cleaners",
+            "Labor cost at {hourlyRate}/h: {laborCost}"
+          ],
+          "footer": "Quote from crew-hours, schedule from elapsed time. Calibrate the room base against your last three similar cleans."
+        }
+      }
+    },
+    {
+      "slug": "cleaning-quote-calculator",
+      "name": "Standard vs Deep-Clean Job Quote Calculator",
+      "navLabel": "Cleaning Quote Calculator",
+      "navHint": "Standard vs deep clean pricing",
+      "cardTitle": "Standard vs Deep-Clean Job Quote Calculator",
+      "cardDescription": "Quote a standard or deep clean from crew-hours, hourly rate, supplies, travel, frequency discount and target margin.",
+      "cardCta": "Quote a clean",
+      "icon": "receipt",
+      "seoTitle": "House Cleaning Quote Calculator — Standard vs Deep Clean (Free) | RoomSweep",
+      "seoDescription": "Free cleaning quote calculator: enter crew-hours, hourly rate, supplies, travel, frequency and target margin to get a standard clean price, deep-clean price and profit.",
+      "eyebrow": "Free cleaning quote tool",
+      "heroTitle": "Standard vs Deep-Clean Job Quote Calculator",
+      "heroLead": "Build a cleaning price that covers labor, supplies, travel and margin.",
+      "metaPills": [
+        "No sign-up",
+        "Standard + deep clean",
+        "Works on mobile"
+      ],
+      "intro": "Most underpriced cleaning jobs are not lost on labor alone. They are lost on supplies, travel and the extra time a deep clean quietly adds. This calculator takes your standard crew-hours and hourly rate, applies a 45% deep-clean time load and a 35% supply load when selected, then applies frequency discounts and target margin to produce a quote.",
+      "formulaTitle": "How the cleaning quote is built",
+      "formulaLead": "Start with billable crew-hours, add supply and travel costs, apply any recurring discount, then divide by one minus the target margin.",
+      "formulas": [
+        {
+          "label": "Billable crew-hours",
+          "code": "Standard crew-hours × (1 + 45% if deep clean)",
+          "note": "A deep clean adds detailed work. If your scope includes carpets or windows, add those hours separately."
+        },
+        {
+          "label": "Direct cost",
+          "code": "Labor + Supplies × deep-clean load + Travel",
+          "note": "Supplies rise by 35% on a deep clean because more product and cloths are used."
+        },
+        {
+          "label": "After frequency discount",
+          "code": "Direct cost × (1 − Frequency discount %)",
+          "note": "Weekly cleans earn 10% and biweekly cleans earn 5% in the default model; one-time and monthly are 0%."
+        },
+        {
+          "label": "Margin-safe quote",
+          "code": "After-discount cost ÷ (1 − Target margin % ÷ 100)",
+          "note": "A 25% margin on price divides by 0.75, not by multiplying by 1.25."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Standard crew-hours",
+            "Enter the time estimate",
+            "3.2 hours"
+          ],
+          [
+            "Labor",
+            "3.2 × $28",
+            "$89.60"
+          ],
+          [
+            "Supplies",
+            "Standard supply cost",
+            "$12.00"
+          ],
+          [
+            "Travel",
+            "Travel and parking",
+            "$8.00"
+          ],
+          [
+            "Gross direct cost",
+            "$89.60 + $12.00 + $8.00",
+            "$109.60"
+          ],
+          [
+            "Weekly discount",
+            "$109.60 × 10%",
+            "$10.96"
+          ],
+          [
+            "Net direct cost",
+            "$109.60 − $10.96",
+            "$98.64"
+          ],
+          [
+            "Quote at 25% margin",
+            "$98.64 ÷ 0.75",
+            "$131.52"
+          ]
+        ]
+      },
+      "howToTitle": "How to quote a clean without giving away the margin",
+      "steps": [
+        "Run the room-by-room time estimator first and use crew-hours, not elapsed time, as the base.",
+        "Enter your real labor rate, including payroll taxes or contractor cover.",
+        "Add supplies per visit and travel. If you park, pay tolls or carry equipment, include it.",
+        "Choose the frequency. Weekly and biweekly clients get a lower rate because the home stays cleaner and the route is predictable.",
+        "Turn on deep clean only when the scope includes detailed work, then check the extra time against your own experience.",
+        "Set a target margin you can defend. 20–30% is a practical range after labor is paid; review the quote before sending it."
+      ],
+      "notes": [
+        {
+          "heading": "Recurring discounts should come from lower cost, not hope",
+          "body": "A weekly home is usually faster and cheaper to clean than a monthly one because dust and grime never build up. The 10% weekly discount works when that lower time is already reflected in the estimate. If you apply a discount while keeping the first-clean time in the quote, you are paying the client to come back."
+        },
+        {
+          "heading": "Deep clean pricing needs its own line",
+          "body": "A deep clean is not a standard clean with a higher number. It is inside appliances, limescale, skirting, door frames and built-up grime. The calculator applies a 45% time load, but you should add separate lines for carpets, windows, balconies or garages. Itemised extras keep the quote clear and stop the scope from expanding at the door."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much should I charge for a 3-bedroom house clean?",
+          "a": "Using 3.2 crew-hours at $28 per hour, $12 supplies, $8 travel and a 25% margin, a standard clean quotes at about $132 before a weekly discount. A weekly discount of 10% would bring it to about $118. Local rates vary, so use your own labor rate and supply cost."
+        },
+        {
+          "q": "Should a deep clean cost more than a standard clean?",
+          "a": "Yes, because it takes longer and uses more supplies. The calculator adds 45% to crew-hours and 35% to supply cost. On a 3.2-hour standard job, that takes the work to about 4.6 crew-hours before margin."
+        },
+        {
+          "q": "How do I apply a weekly or biweekly discount?",
+          "a": "Choose the frequency in the calculator. Weekly cleans apply a 10% discount and biweekly cleans apply 5% in the default model. Check that your time estimate already reflects the easier condition of a recurring home before you use the discount."
+        }
+      ],
+      "calc": {
+        "title": "Standard vs Deep-Clean Job Quote Calculator",
+        "subtitle": "Crew-hours, supplies, travel, frequency and margin to a client quote.",
+        "kicker": "Job quote",
+        "note": "Use crew-hours from the time estimator. Deep clean adds 45% time and 35% supplies.",
+        "presets": [
+          {
+            "key": "three-bed-weekly",
+            "label": "3-bed weekly",
+            "values": {
+              "baseHours": 3.2,
+              "hourlyRate": 28,
+              "supplies": 12,
+              "travelFee": 8,
+              "marginPct": 25,
+              "deepClean": false,
+              "frequency": "weekly"
+            }
+          },
+          {
+            "key": "deep-move-out",
+            "label": "Deep move-out",
+            "values": {
+              "baseHours": 4.5,
+              "hourlyRate": 30,
+              "supplies": 15,
+              "travelFee": 10,
+              "marginPct": 25,
+              "deepClean": true,
+              "frequency": "one-time"
+            }
+          },
+          {
+            "key": "small-condo-biweekly",
+            "label": "Small condo biweekly",
+            "values": {
+              "baseHours": 2,
+              "hourlyRate": 26,
+              "supplies": 8,
+              "travelFee": 5,
+              "marginPct": 22,
+              "deepClean": false,
+              "frequency": "biweekly"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "baseHours",
+            "label": "Standard crew-hours",
+            "type": "number",
+            "default": 3.2,
+            "min": 0.5,
+            "max": 60,
+            "step": 0.25,
+            "unit": "h"
+          },
+          {
+            "key": "hourlyRate",
+            "label": "Labor rate",
+            "type": "number",
+            "default": 28,
+            "min": 0,
+            "step": 1,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "supplies",
+            "label": "Supplies per visit",
+            "type": "number",
+            "default": 12,
+            "min": 0,
+            "step": 1,
+            "prefix": "$"
+          },
+          {
+            "key": "travelFee",
+            "label": "Travel and parking",
+            "type": "number",
+            "default": 8,
+            "min": 0,
+            "step": 1,
+            "prefix": "$"
+          },
+          {
+            "key": "marginPct",
+            "label": "Target margin",
+            "type": "range",
+            "default": 25,
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "deepClean",
+            "label": "Deep-clean job",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Adds 45% to crew-hours and 35% to supplies."
+          },
+          {
+            "key": "frequency",
+            "label": "Cleaning frequency",
+            "type": "select",
+            "default": "weekly",
+            "options": [
+              {
+                "value": "one-time",
+                "label": "One-time (0%)"
+              },
+              {
+                "value": "monthly",
+                "label": "Monthly (0%)"
+              },
+              {
+                "value": "biweekly",
+                "label": "Biweekly (5%)"
+              },
+              {
+                "value": "weekly",
+                "label": "Weekly (10%)"
+              }
+            ]
+          }
+        ],
+        "compute": "var baseHours=Math.max(0,Number(v.baseHours));var rate=Math.max(0,Number(v.hourlyRate));var supplies=Math.max(0,Number(v.supplies));var travel=Math.max(0,Number(v.travelFee));var margin=Math.min(70,Math.max(0,Number(v.marginPct)));var discountMap={'one-time':0,monthly:0,biweekly:0.05,weekly:0.10};var discount=discountMap[v.frequency]||0;var billableHours=baseHours*(v.deepClean?1.45:1);var laborCost=billableHours*rate;var supplyCost=supplies*(v.deepClean?1.35:1);var grossDirect=laborCost+supplyCost+travel;var discountAmount=grossDirect*discount;var directCost=grossDirect-discountAmount;var quote=directCost/(1-margin/100);var profit=quote-directCost;return {quote:quote,billableHours:billableHours,directCost:directCost,profit:profit,laborCost:laborCost,supplyCost:supplyCost,travelFee:travel,discountAmount:discountAmount,grossDirect:grossDirect};",
+        "results": [
+          {
+            "key": "quote",
+            "label": "Client quote",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Price after frequency discount and target margin"
+          },
+          {
+            "key": "billableHours",
+            "label": "Billable crew-hours",
+            "format": "number",
+            "digits": 2,
+            "sub": "Includes the deep-clean time load"
+          },
+          {
+            "key": "directCost",
+            "label": "Net direct cost",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Labor, supplies and travel after discount"
+          },
+          {
+            "key": "profit",
+            "label": "Gross profit",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Quote minus net direct cost"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "laborCost",
+            "label": "Labor cost",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "supplyCost",
+            "label": "Supply cost",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "travelFee",
+            "label": "Travel and parking",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "discountAmount",
+            "label": "Frequency discount",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "grossDirect",
+            "label": "Gross direct cost",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "profit",
+            "label": "Gross profit",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.deepClean",
+            "level": "info",
+            "text": "Deep clean is on. Add separate lines for carpets, windows, ovens or garages so the detailed work does not get absorbed into the base."
+          },
+          {
+            "when": "v.frequency === 'weekly'",
+            "level": "info",
+            "text": "A 10% weekly discount works only if recurring homes are faster. Check that your crew-hours already reflect the easier condition."
+          },
+          {
+            "when": "v.marginPct < 15",
+            "level": "warn",
+            "text": "A margin below 15% leaves little room for callbacks, supplies or a longer first clean. Raise the margin or reduce the frequency discount."
+          },
+          {
+            "when": "m.quote > 0",
+            "level": "ok",
+            "text": "Send the quote with the scope and frequency in writing, and note that the price assumes the condition seen at the walk-through."
+          }
+        ],
+        "copy": {
+          "title": "ROOMSWEEP — CLEANING QUOTE",
+          "lines": [
+            "Job: {baseHours} standard crew-hours · deep clean: {deepClean} · frequency: {frequency}",
+            "Billable crew-hours: {billableHours} at {hourlyRate}/h",
+            "Labor: {laborCost} · supplies: {supplyCost} · travel: {travelFee}",
+            "Gross direct cost: {grossDirect} · frequency discount: {discountAmount} · net direct cost: {directCost}",
+            "Quote at {marginPct}% margin: {quote} · estimated gross profit: {profit}"
+          ],
+          "footer": "Quote assumes the condition seen at the walk-through. Add itemised extras for carpets, windows, ovens or garages."
+        }
+      }
+    },
+    {
+      "slug": "crew-margin-calculator",
+      "name": "Cleaning Team Labor & Supply Margin Calculator",
+      "navLabel": "Crew Margin Calculator",
+      "navHint": "Pay, non-billable time and profit",
+      "cardTitle": "Cleaning Team Labor & Supply Margin Calculator",
+      "cardDescription": "Check weekly revenue, crew pay, supplies, non-billable time, overhead and the true profit left from a cleaning schedule.",
+      "cardCta": "Check crew margin",
+      "icon": "scale",
+      "seoTitle": "Cleaning Business Profit & Crew Margin Calculator (Free) | RoomSweep",
+      "seoDescription": "Free cleaning team margin calculator: enter jobs per week, crew-hours, pay rate, hourly charge, supplies, non-billable time and overhead to see weekly profit and true cost per crew-hour.",
+      "eyebrow": "Free crew margin tool",
+      "heroTitle": "Cleaning Team Labor & Supply Margin Calculator",
+      "heroLead": "See what the weekly schedule really leaves after crew pay, supplies, non-billable time and overhead.",
+      "metaPills": [
+        "No sign-up",
+        "Payroll + overhead",
+        "Works on mobile"
+      ],
+      "intro": "Revenue looks healthy until you count the time nobody bills: loading the van, driving between jobs, cleaning equipment and replying to clients. This calculator uses weekly jobs, crew-hours, pay rate, supplies and non-billable hours to show contribution margin and the true cost per crew-hour.",
+      "formulaTitle": "How the crew margin is calculated",
+      "formulaLead": "Weekly revenue is compared with the real cost of delivering it, including paid non-billable time. Monthly profit subtracts overhead at 52 weeks divided by 12.",
+      "formulas": [
+        {
+          "label": "Weekly revenue",
+          "code": "Jobs per week × Crew-hours per job × Charge per crew-hour",
+          "note": "Billing by crew-hour keeps revenue aligned with the work delivered."
+        },
+        {
+          "label": "Weekly direct cost",
+          "code": "(Jobs × Hours × Pay) + (Non-billable hours × Pay) + (Jobs × Supplies)",
+          "note": "Non-billable time is paid time, so it belongs in the cost of the week."
+        },
+        {
+          "label": "Contribution margin",
+          "code": "(Weekly revenue − Weekly direct cost) ÷ Weekly revenue × 100",
+          "note": "This is the share of revenue left to cover overhead and profit."
+        },
+        {
+          "label": "Monthly profit",
+          "code": "Weekly contribution × 52 ÷ 12 − Monthly overhead",
+          "note": "Overhead covers insurance, software, vehicle costs, marketing and admin."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Weekly revenue",
+            "12 jobs × 2.4 h × $42",
+            "$1,209.60"
+          ],
+          [
+            "Crew pay",
+            "12 × 2.4 × $18",
+            "$518.40"
+          ],
+          [
+            "Non-billable pay",
+            "8 h × $18",
+            "$144.00"
+          ],
+          [
+            "Supplies",
+            "12 × $9",
+            "$108.00"
+          ],
+          [
+            "Weekly direct cost",
+            "$518.40 + $144 + $108",
+            "$770.40"
+          ],
+          [
+            "Weekly contribution",
+            "$1,209.60 − $770.40",
+            "$439.20"
+          ],
+          [
+            "Monthly profit",
+            "$439.20 × 4.333 − $950",
+            "$953.20"
+          ],
+          [
+            "True cost per crew-hour",
+            "$770.40 ÷ 28.8 h",
+            "$26.75"
+          ]
+        ]
+      },
+      "howToTitle": "How to check whether a cleaning schedule is actually profitable",
+      "steps": [
+        "Count jobs per week and average crew-hours per job from your quote sheets, not from your best week.",
+        "Use the real pay rate for the crew member doing the work, including any payroll tax or contractor differential.",
+        "Enter the amount you charge per crew-hour. If you quote by job, divide the quote by crew-hours to get this number.",
+        "Add supplies per job and paid non-billable hours such as driving, loading, admin and equipment cleaning.",
+        "Enter monthly overhead: insurance, software, phone, vehicle, marketing, accounting and a share of equipment replacement.",
+        "If monthly profit is thin, fix the charge per crew-hour, the non-billable load or the route density before taking on more jobs."
+      ],
+      "notes": [
+        {
+          "heading": "Non-billable time is the hidden job cost",
+          "body": "A crew that cleans for 24 hours a week but spends 10 paid hours driving and loading is really working 34 hours. If the charge only covers the 24 billable hours, the extra 10 hours come straight out of profit. Track non-billable time for one full week and enter the real number; it is usually higher than expected."
+        },
+        {
+          "heading": "Route density beats a busy calendar",
+          "body": "Two jobs across town can leave less profit than one job plus a shorter drive. Use the margin calculator to compare a compact day with a scattered one. When travel time is paid, route density is a pricing decision, not just a scheduling preference."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a healthy margin for a small cleaning team?",
+          "a": "A contribution margin of 35–50% after crew pay, supplies and non-billable time is a practical range for a small team. After monthly overhead, a net profit of 10–20% of revenue is a reasonable target, depending on how much the owner works in the business."
+        },
+        {
+          "q": "Should non-billable hours be included in the margin calculation?",
+          "a": "Yes, if those hours are paid. Driving, loading, equipment cleaning, quotes and admin all consume paid time. Leaving them out makes the schedule look more profitable than it is."
+        },
+        {
+          "q": "How do I find my true cost per crew-hour?",
+          "a": "Divide weekly direct cost by billable crew-hours. The calculator includes crew pay, non-billable pay and supplies, so the result is the real cost of delivering one billed crew-hour. Compare it with what you charge."
+        }
+      ],
+      "calc": {
+        "title": "Cleaning Team Labor & Supply Margin Calculator",
+        "subtitle": "Jobs, crew pay, non-billable time, supplies and overhead to real weekly profit.",
+        "kicker": "Crew margin",
+        "note": "Include paid non-billable time. It is part of the cost of the week even when it never appears on a client quote.",
+        "presets": [
+          {
+            "key": "solo-standard",
+            "label": "Solo cleaner",
+            "values": {
+              "jobsPerWeek": 14,
+              "crewHoursPerJob": 2,
+              "teamPayPerHour": 17,
+              "chargePerCrewHour": 40,
+              "supplyCostPerJob": 8,
+              "nonBillableHoursWeek": 6,
+              "monthlyOverhead": 650
+            }
+          },
+          {
+            "key": "two-person-team",
+            "label": "Two-person team",
+            "values": {
+              "jobsPerWeek": 18,
+              "crewHoursPerJob": 3,
+              "teamPayPerHour": 18,
+              "chargePerCrewHour": 44,
+              "supplyCostPerJob": 11,
+              "nonBillableHoursWeek": 10,
+              "monthlyOverhead": 1450
+            }
+          },
+          {
+            "key": "deep-clean-addon",
+            "label": "Deep-clean route",
+            "values": {
+              "jobsPerWeek": 8,
+              "crewHoursPerJob": 4.5,
+              "teamPayPerHour": 19,
+              "chargePerCrewHour": 52,
+              "supplyCostPerJob": 16,
+              "nonBillableHoursWeek": 5,
+              "monthlyOverhead": 800
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "jobsPerWeek",
+            "label": "Jobs per week",
+            "type": "number",
+            "default": 12,
+            "min": 1,
+            "max": 200,
+            "step": 1
+          },
+          {
+            "key": "crewHoursPerJob",
+            "label": "Crew-hours per job",
+            "type": "number",
+            "default": 2.4,
+            "min": 0.25,
+            "max": 40,
+            "step": 0.25,
+            "unit": "h"
+          },
+          {
+            "key": "teamPayPerHour",
+            "label": "Crew pay rate",
+            "type": "number",
+            "default": 18,
+            "min": 0,
+            "step": 1,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "chargePerCrewHour",
+            "label": "Charge per crew-hour",
+            "type": "number",
+            "default": 42,
+            "min": 0,
+            "step": 1,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "supplyCostPerJob",
+            "label": "Supplies per job",
+            "type": "number",
+            "default": 9,
+            "min": 0,
+            "step": 1,
+            "prefix": "$"
+          },
+          {
+            "key": "nonBillableHoursWeek",
+            "label": "Paid non-billable hours",
+            "type": "number",
+            "default": 8,
+            "min": 0,
+            "max": 100,
+            "step": 0.5,
+            "unit": "h"
+          },
+          {
+            "key": "monthlyOverhead",
+            "label": "Monthly overhead",
+            "type": "number",
+            "default": 950,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var jobs=Math.max(1,Number(v.jobsPerWeek));var hours=Math.max(0,Number(v.crewHoursPerJob));var pay=Math.max(0,Number(v.teamPayPerHour));var charge=Math.max(0,Number(v.chargePerCrewHour));var supplies=Math.max(0,Number(v.supplyCostPerJob));var nonBillable=Math.max(0,Number(v.nonBillableHoursWeek));var overhead=Math.max(0,Number(v.monthlyOverhead));var weeklyRevenue=jobs*hours*charge;var weeklyLabor=jobs*hours*pay;var nonBillableCost=nonBillable*pay;var weeklySupplies=jobs*supplies;var weeklyDirect=weeklyLabor+nonBillableCost+weeklySupplies;var weeklyContribution=weeklyRevenue-weeklyDirect;var monthlyProfit=weeklyContribution*52/12-overhead;var contributionMarginPct=weeklyRevenue>0?weeklyContribution/weeklyRevenue*100:0;var billableHours=jobs*hours;var costPerCrewHour=billableHours>0?weeklyDirect/billableHours:0;return {monthlyProfit:monthlyProfit,contributionMarginPct:contributionMarginPct,costPerCrewHour:costPerCrewHour,weeklyRevenue:weeklyRevenue,weeklyLabor:weeklyLabor,nonBillableCost:nonBillableCost,weeklySupplies:weeklySupplies,weeklyDirect:weeklyDirect,weeklyContribution:weeklyContribution};",
+        "results": [
+          {
+            "key": "monthlyProfit",
+            "label": "Monthly profit",
+            "format": "currency",
+            "digits": 2,
+            "sub": "After direct costs and monthly overhead"
+          },
+          {
+            "key": "contributionMarginPct",
+            "label": "Contribution margin",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Share of revenue left after direct costs"
+          },
+          {
+            "key": "costPerCrewHour",
+            "label": "True cost per crew-hour",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Includes pay, non-billable time and supplies"
+          },
+          {
+            "key": "weeklyRevenue",
+            "label": "Weekly revenue",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Jobs × crew-hours × charge"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "weeklyLabor",
+            "label": "Billable crew pay",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "nonBillableCost",
+            "label": "Non-billable pay",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "weeklySupplies",
+            "label": "Supplies",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "weeklyDirect",
+            "label": "Weekly direct cost",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "weeklyContribution",
+            "label": "Weekly contribution",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "monthlyProfit",
+            "label": "Monthly profit after overhead",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.contributionMarginPct < 30",
+            "level": "warn",
+            "text": "Contribution margin is below 30%. Raise the charge per crew-hour, reduce non-billable time or group jobs closer together."
+          },
+          {
+            "when": "v.nonBillableHoursWeek > v.jobsPerWeek * v.crewHoursPerJob * 0.25",
+            "level": "info",
+            "text": "Non-billable time is more than a quarter of billable crew-hours. Track loading, driving and admin for one week to see where it goes."
+          },
+          {
+            "when": "m.costPerCrewHour > v.chargePerCrewHour",
+            "level": "warn",
+            "text": "True cost per crew-hour is above the charge. The schedule is losing money before overhead is even added."
+          },
+          {
+            "when": "m.monthlyProfit > 0",
+            "level": "ok",
+            "text": "The schedule covers direct costs and overhead. Recheck after a pay rise, a fuel change or a new route."
+          }
+        ],
+        "copy": {
+          "title": "ROOMSWEEP — CREW MARGIN CHECK",
+          "lines": [
+            "Schedule: {jobsPerWeek} jobs/week · {crewHoursPerJob} crew-hours/job · {nonBillableHoursWeek} paid non-billable hours",
+            "Weekly revenue: {weeklyRevenue} at {chargePerCrewHour}/crew-hour",
+            "Direct cost: crew pay {weeklyLabor} + non-billable {nonBillableCost} + supplies {weeklySupplies} = {weeklyDirect}",
+            "Contribution: {weeklyContribution} · margin: {contributionMarginPct} · true cost per crew-hour: {costPerCrewHour}",
+            "Monthly profit after {monthlyOverhead} overhead: {monthlyProfit}"
+          ],
+          "footer": "Recheck after pay changes, fuel changes or route changes. Contribution margin must cover overhead and owner pay."
+        }
+      }
+    },
+    {
+      "slug": "chore-rotation-builder",
+      "name": "Weekly & Monthly Chore Rotation Planner",
+      "navLabel": "Chore Rotation Planner",
+      "navHint": "Tasks, minutes and fair rotation",
+      "cardTitle": "Weekly & Monthly Chore Rotation Planner",
+      "cardDescription": "Plan daily, weekly and monthly chores, estimate team hours and per-person minutes, and set a fair rotation cycle.",
+      "cardCta": "Build a rotation",
+      "icon": "users",
+      "seoTitle": "Weekly & Monthly Chore Rotation Planner (Free) | RoomSweep",
+      "seoDescription": "Free chore rotation calculator: enter people, daily, weekly and monthly chores, minutes per chore and a buffer to get team hours, per-person minutes and rotation cycle length.",
+      "eyebrow": "Free household rotation tool",
+      "heroTitle": "Weekly & Monthly Chore Rotation Planner",
+      "heroLead": "Turn a long chore list into a fair rotation with realistic minutes and a buffer for real life.",
+      "metaPills": [
+        "No sign-up",
+        "Daily + weekly + monthly",
+        "Works on mobile"
+      ],
+      "intro": "Chore charts fail when they list tasks without minutes or owners. This planner counts daily, weekly and monthly chore events, applies a buffer for the tasks that always take longer, and shows team hours, per-person minutes and the number of weeks before the rotation repeats.",
+      "formulaTitle": "How the chore rotation is calculated",
+      "formulaLead": "Every chore event is counted for a typical month. Minutes per chore and a buffer create the team workload, which is then divided across the people sharing it.",
+      "formulas": [
+        {
+          "label": "Monthly chore events",
+          "code": "(Daily chores × 30) + (Weekly chores × 4) + Monthly chores",
+          "note": "Daily and weekly tasks are counted over a typical 30-day month."
+        },
+        {
+          "label": "Team minutes",
+          "code": "Monthly events × Minutes per chore × (1 + Buffer % ÷ 100)",
+          "note": "The buffer covers setup, drying time, interruptions and the tasks that always run long."
+        },
+        {
+          "label": "Minutes per person per week",
+          "code": "Team minutes ÷ People ÷ 4.33 weeks",
+          "note": "This is the average weekly share, not a promise that every week feels equal."
+        },
+        {
+          "label": "Rotation cycle",
+          "code": "People weeks",
+          "note": "A four-person household can rotate four weekly zone assignments before repeating."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Daily events",
+            "5 chores × 30 days",
+            "150"
+          ],
+          [
+            "Weekly events",
+            "8 chores × 4 weeks",
+            "32"
+          ],
+          [
+            "Monthly events",
+            "6 chores × 1",
+            "6"
+          ],
+          [
+            "Total events",
+            "150 + 32 + 6",
+            "188"
+          ],
+          [
+            "Base minutes",
+            "188 × 15 min",
+            "2,820 min"
+          ],
+          [
+            "Buffer",
+            "2,820 × 15%",
+            "423 min"
+          ],
+          [
+            "Team time",
+            "2,820 + 423",
+            "3,243 min / month"
+          ],
+          [
+            "Per person per week",
+            "3,243 ÷ 4 ÷ 4.33",
+            "187 min"
+          ]
+        ]
+      },
+      "howToTitle": "How to build a rotation people will actually follow",
+      "steps": [
+        "List the chores that happen daily, weekly and monthly. Keep the definitions specific: counters and sink is a task, kitchen is a zone.",
+        "Estimate minutes per chore. Use the slowest realistic time, not the fastest possible time.",
+        "Add a buffer for setup, drying, interruptions and the jobs that always take longer. 10–20% is a practical starting range.",
+        "Enter the number of people sharing the work. The planner shows weekly minutes per person and the tasks each person handles in a month.",
+        "Assign zones to people for a full cycle, then rotate. Pair heavy and light weeks so the same person is not always on bathrooms.",
+        "Print the rotation and leave it where everyone can see it. Review after one month and move tasks that consistently run over."
+      ],
+      "notes": [
+        {
+          "heading": "Fair is not the same as identical",
+          "body": "Two people can spend the same number of minutes and still have very different weeks. A bathroom deep clean is harder than wiping down a hallway, even if both take twenty minutes. Rotate the heavy zones on a fixed cycle, and let the person who handles the most unpleasant task trade a lighter one."
+        },
+        {
+          "heading": "A buffer protects the schedule from real life",
+          "body": "A chore chart that fills every minute to the edge breaks the first time someone works late or a child is sick. The buffer is not padding; it is the slack that keeps the rotation from turning into a list of failures. Ten to twenty percent is usually enough to absorb setup, drying and the occasional interruption."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many chore minutes should each person do per week?",
+          "a": "It depends on the household and the condition of the home. In the sample of four people sharing five daily, eight weekly and six monthly chores at 15 minutes with a 15% buffer, the average share is about 187 minutes per person per week, or roughly three hours."
+        },
+        {
+          "q": "How often should a chore rotation change?",
+          "a": "A weekly zone swap with a four-week cycle is easy to remember and keeps heavy rooms moving. Monthly rotations can feel more stable but let one person carry the same hard job for longer. Choose one cycle and keep it visible."
+        },
+        {
+          "q": "What if one person does not complete their tasks?",
+          "a": "Make the tasks smaller and time-bound, and make the status visible. A weekly check-in where completed tasks are marked and moved is more useful than a chart that silently falls behind. If a task consistently takes longer than its estimate, update the time rather than blaming the person."
+        }
+      ],
+      "calc": {
+        "title": "Weekly & Monthly Chore Rotation Planner",
+        "subtitle": "Chore events, minutes and people to a fair rotation cycle.",
+        "kicker": "Chore rotation",
+        "note": "Count chore events, not just jobs. The buffer covers setup, drying time and interruptions.",
+        "presets": [
+          {
+            "key": "family-four",
+            "label": "Family of 4",
+            "values": {
+              "people": 4,
+              "dailyChores": 5,
+              "weeklyChores": 8,
+              "monthlyChores": 6,
+              "minutesPerChore": 15,
+              "bufferPct": 15
+            }
+          },
+          {
+            "key": "couple",
+            "label": "Couple",
+            "values": {
+              "people": 2,
+              "dailyChores": 3,
+              "weeklyChores": 6,
+              "monthlyChores": 4,
+              "minutesPerChore": 20,
+              "bufferPct": 10
+            }
+          },
+          {
+            "key": "shared-flat",
+            "label": "Shared flat of 3",
+            "values": {
+              "people": 3,
+              "dailyChores": 4,
+              "weeklyChores": 5,
+              "monthlyChores": 3,
+              "minutesPerChore": 12,
+              "bufferPct": 20
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "people",
+            "label": "People sharing chores",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 20,
+            "step": 1,
+            "unit": "people"
+          },
+          {
+            "key": "dailyChores",
+            "label": "Daily chore events",
+            "type": "number",
+            "default": 5,
+            "min": 0,
+            "max": 50,
+            "step": 1
+          },
+          {
+            "key": "weeklyChores",
+            "label": "Weekly chore events",
+            "type": "number",
+            "default": 8,
+            "min": 0,
+            "max": 50,
+            "step": 1
+          },
+          {
+            "key": "monthlyChores",
+            "label": "Monthly chore events",
+            "type": "number",
+            "default": 6,
+            "min": 0,
+            "max": 50,
+            "step": 1
+          },
+          {
+            "key": "minutesPerChore",
+            "label": "Minutes per chore",
+            "type": "number",
+            "default": 15,
+            "min": 1,
+            "max": 240,
+            "step": 1,
+            "unit": "min"
+          },
+          {
+            "key": "bufferPct",
+            "label": "Buffer",
+            "type": "range",
+            "default": 15,
+            "min": 0,
+            "max": 50,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var people=Math.max(1,Math.round(Number(v.people)));var daily=Math.max(0,Number(v.dailyChores));var weekly=Math.max(0,Number(v.weeklyChores));var monthly=Math.max(0,Number(v.monthlyChores));var minutes=Math.max(1,Number(v.minutesPerChore));var buffer=Math.max(0,Number(v.bufferPct));var dailyEvents=daily*30;var weeklyEvents=weekly*4;var totalEvents=dailyEvents+weeklyEvents+monthly;var baseMinutes=totalEvents*minutes;var bufferMinutes=baseMinutes*buffer/100;var teamMinutes=baseMinutes+bufferMinutes;var teamHoursPerMonth=teamMinutes/60;var perPersonMinutes=teamMinutes/people;var minutesPerPersonWeek=perPersonMinutes/(52/12);var tasksPerPersonMonth=totalEvents/people;var rotationCycleWeeks=people;return {teamHoursPerMonth:teamHoursPerMonth,minutesPerPersonWeek:minutesPerPersonWeek,tasksPerPersonMonth:tasksPerPersonMonth,rotationCycleWeeks:rotationCycleWeeks,dailyEvents:dailyEvents,weeklyEvents:weeklyEvents,monthlyEvents:monthly,baseMinutes:baseMinutes,bufferMinutes:bufferMinutes,teamMinutes:teamMinutes};",
+        "results": [
+          {
+            "key": "teamHoursPerMonth",
+            "label": "Team hours per month",
+            "format": "number",
+            "digits": 1,
+            "sub": "All chore events plus buffer"
+          },
+          {
+            "key": "minutesPerPersonWeek",
+            "label": "Minutes per person / week",
+            "format": "number",
+            "digits": 0,
+            "sub": "Average weekly share across the group"
+          },
+          {
+            "key": "tasksPerPersonMonth",
+            "label": "Chore events per person",
+            "format": "number",
+            "digits": 1,
+            "sub": "Monthly events divided by people"
+          },
+          {
+            "key": "rotationCycleWeeks",
+            "label": "Rotation cycle",
+            "format": "integer",
+            "sub": "Weeks before a zone assignment repeats"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "dailyEvents",
+            "label": "Daily events per month",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "weeklyEvents",
+            "label": "Weekly events per month",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "baseMinutes",
+            "label": "Base minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "bufferMinutes",
+            "label": "Buffer minutes",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "teamMinutes",
+            "label": "Team minutes per month",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "tasksPerPersonMonth",
+            "label": "Chore events per person",
+            "format": "number",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.minutesPerPersonWeek > 240",
+            "level": "warn",
+            "text": "More than four hours per person per week is a heavy chore load. Reduce the list, lower the frequency or bring in outside help for the big monthly tasks."
+          },
+          {
+            "when": "v.bufferPct < 10",
+            "level": "info",
+            "text": "A buffer below 10% leaves little room for setup, drying and interruptions. Try 15% and compare with a real week."
+          },
+          {
+            "when": "v.people === 1",
+            "level": "info",
+            "text": "With one person the rotation does not change hands. Use the plan to spread heavy tasks across different days instead."
+          },
+          {
+            "when": "m.teamHoursPerMonth > 0",
+            "level": "ok",
+            "text": "Print the rotation where everyone can see it, mark completed tasks and review the minutes after one month."
+          }
+        ],
+        "copy": {
+          "title": "ROOMSWEEP — CHORE ROTATION PLAN",
+          "lines": [
+            "Group: {people} people · {dailyChores} daily · {weeklyChores} weekly · {monthlyChores} monthly chore events",
+            "Monthly events: {dailyEvents} daily + {weeklyEvents} weekly + {monthlyEvents} monthly",
+            "Team time: {baseMinutes} base min + {bufferMinutes} buffer min = {teamMinutes} min ({teamHoursPerMonth} h)",
+            "Per person: {minutesPerPersonWeek} min/week · {tasksPerPersonMonth} chore events/month",
+            "Rotation cycle: {rotationCycleWeeks} weeks"
+          ],
+          "footer": "Review the list after one month. Move tasks that consistently run over into the buffer or reduce their frequency."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "room by room cleaning time calculator",
+    "house cleaning estimate template",
+    "cleaning quote calculator hourly rate",
+    "deep clean vs standard clean pricing",
+    "weekly chore rotation chart",
+    "small cleaning business profit calculator",
+    "cleaner job cost spreadsheet",
+    "household cleaning schedule by room",
+    "move out cleaning quote template",
+    "cleaning crew labor cost calculator",
+    "residential cleaning pricing spreadsheet",
+    "family chore chart rotation template",
+    "deep cleaning time per room",
+    "cleaning business margin calculator",
+    "airbnb turnover cleaning checklist template"
+  ],
+  "guides": [
+    "cleaning-time-by-room-guide",
+    "house-cleaning-quote-margin-guide"
+  ]
+}
