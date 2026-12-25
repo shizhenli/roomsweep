@@ -6,7 +6,7 @@
   "tagline": "Room-by-Room Cleaning Routines & Crew Checklists",
   "siteUrl": "https://roomsweep.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 19,
   "checkoutUrl": "https://www.creem.io/payment/prod_1lqZfPz6cyfhC0qSWObHbQ",
   "supportEmail": "lshizhen56@gmail.com",
@@ -1912,5 +1912,7 @@
   "guides": [
     "cleaning-time-by-room-guide",
     "house-cleaning-quote-margin-guide"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
